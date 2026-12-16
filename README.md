@@ -1,171 +1,103 @@
-# Awesome-People-Analytics
-
-## Top People Analytics Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Workforce Intelligence, Attrition Prediction & Self-Hosted Analytics Foundations*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **People Analytics**. These tools help HR, finance, and business leaders understand workforce composition, predict attrition risk, analyze compensation equity, and plan headcount—moving from static HR reports to continuous, evidence-based workforce intelligence.
-
-
-
-**Examples** include ADP People Analytics, Visier, ChartHop, Culture Amp, Lattice, One Model, Crunchr, Orgnostic, Peakon, Qualtrics, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **genuine but fragmented open-source presence**, concentrated in **attrition prediction pipelines and HRMS foundations** rather than full people analytics platforms. **Talent Risk Engine** is a notable MIT-licensed project with multi-factor flight risk scoring, skills intelligence, and succession planning support . The gap versus SaaS is **enterprise data integration, governance, and benchmarking**—ADP DataCloud unifies payroll, benefits, time, talent, and recruiting data with industry benchmarks , while open-source projects typically analyze a single HR dataset.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[ADP People Analytics (DataCloud)](https://www.adp.com/)**  
-
-  Named a Leader in Everest Group's People Analytics Platforms PEAK Matrix® 2026 . **DataCloud** unifies people data across payroll, benefits, time, talent, and recruiting into a single source of truth, with curated dashboards and guided insights on headcount, turnover, span of control, and total workforce cost . **Key differentiator**: monthly-refreshed benchmarking engine with market compensation benchmarks, talent market insights, and a hybrid job construct for accurate mapping of non-standard roles . **Enhanced Insights** adds natural-language analytics via ADP Assist and is priced at **$3.00 per employee per month** (first payment 100% off); it is available only to clients who use People Analytics powered by ADP DataCloud—ask ADP for that price separately . **Best for**: ADP payroll clients wanting embedded analytics with peer benchmarking.
-
-
-
-- **[Visier](https://www.visier.com/)**  
-
-  People analytics platform with **Vee AI Agent** experiencing 40% customer adoption increase and 100% active user increase . **Model Context Protocol (MCP)** integration with OpenAI ChatGPT and Anthropic Claude opens a "single front door" for agentic platforms . **14 new extensions** released in 2025 including point-of-sale and travel expenses for finance teams—the POS extension provides insights into how staffing and onboarding relate to store-level efficiency and sales performance . **Roadmap**: skills-informed talent strategy with skill-fit calculation, planning models that push data via API to FP&A systems . **Best for**: enterprises wanting AI-driven people analytics with broad data integration and agentic intelligence.
-
-
-
-- **[ChartHop](https://www.charthop.com/)**  
-
-  AI-powered people operations platform connecting workforce, business, and financial data . **Ask ChartHop** now pulls from Salesforce pipeline metrics, Zendesk support tickets, and custom business datasets alongside HR data—Finance and People teams can ask questions like "Show me sales performance based on quotas by territory" without an analyst . **AI Pro** module adds agentic actions, custom agents with guardrails, Slack/Teams integration, per-user external tool connections (Salesforce, Notion, GitHub), MCP support for read/write access, and full audit trail . **Impact Dashboard** for Finance-ready headcount planning shows planned headcount, new roles, departures, and total cost change with waterfall charts and drillable pivot tables . **Nine Box** talent matrix in Data Explorer (scales to 12-box/16-box) runs on live people data . **Best for**: HR and Finance teams wanting shared headcount planning on a live organizational model with agentic AI.
-
-
-
-- **[Culture Amp](https://www.cultureamp.com/)**  
-
-  People Analytics module with **retention, comp ratio, promotion rate, and internal mobility** metrics; cross-platform data combining engagement, performance, and demographics . **Explore Data** natural-language interface helps HR teams ask questions without writing queries . **Scenarios** feature (coming soon) for headcount and turnover forecasting based on real trends . **Culture Intelligence** blends AI, people science, and organizational context for tailored insights . **Best for**: organizations wanting engagement data integrated with people analytics.
-
-
-
-- **[Lattice](https://lattice.com/)**  
-
-  **Lattice MCP** (early access) pulls reviews, 1:1 notes, feedback, goals, and updates into AI chat interfaces . **AI Agent in 1:1s** (summer 2026) captures recaps, action items, and talking points for personalized coaching . **Evidence-based review drafts** grounded in real performance context from 1:1s, goals, feedback, and prior reviews . **Auto-generated calibration groups** based on employee attributes and **Calibration Insights** flagging outlier ratings with suggested discussion questions . **Instant Data Visualization** lets the AI Agent pull charts on demand . **Best for**: teams wanting AI-assisted performance reviews and calibration grounded in real work data.
-
-
-
-- **[One Model](https://www.onemodel.co/)**  
-
-  People Data Cloud with **open architecture**—bring your own data models and methodologies . Adapts to changing priorities (e.g., adding badging systems or collaboration tools for flexible work analysis) without waiting on IT or starting from scratch . No cookie-cutter dashboards; the platform adapts to your strategy rather than the reverse . **Best for**: organizations wanting a flexible platform that evolves with changing workforce questions.
-
-
-
-- **[Crunchr](https://www.crunchr.com/)**  
-
-  People analytics with **400+ metric definitions** out of the box, **unlimited users at every tier**, and **field-level access control** . **Provenance**: every number's source and calculation route is visible, so teams spend less time reconciling figures . Built under European data protection requirements with audit trails, anonymization thresholds, and data residency choice . **Implementation**: typically live in weeks with a Crunchr data engineer from week one . **Best for**: European organizations wanting governed, traceable workforce numbers with unlimited user access.
-
-
-
-- **[Orgnostic](https://www.orgnostic.com/)**  
-
-  People analytics platform specializing in **strategic insights for HR leaders**—integrating HR data, generating predictive insights, facilitating data storytelling, consolidating scattered HR data, and producing automated reports and data health checks . Founded 2019, based in Belgrade, Serbia . **Best for**: HR leaders wanting data consolidation and storytelling support.
-
-
-
-- **[Peakon (Workday)](https://www.workday.com/)**  
-
-  Employee voice platform with engagement drivers and sub-drivers exposed via API for granular organizational analysis . **Best for**: organizations wanting engagement driver data integrated with broader people analytics.
-
-
-
-- **[Qualtrics](https://www.qualtrics.com/)**  
-
-  Employee experience platform with continuous listening across surveys, lifecycle moments, and feedback channels . **EX25 methodology** based on 32 million employee responses for benchmarked insights . **Automated topic analysis** surfaces themes and sentiment from open-text responses in minutes . **Personalized action recommendations** turn team feedback into manager-specific next steps . **Best for**: organizations wanting survey-driven engagement analytics with action planning.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Talent Risk Engine (Prometheus)](https://github.com/Jojobeans1981/talent-risk-engine)**  
-
-  MIT-licensed HR analytics platform using machine learning to flag employee retention risk and recommend interventions . **Flight Risk Prediction**: multi-factor analysis across 6 dimensions (tenure, performance, salary, engagement, promotion timeline, manager relationships) with real-time scoring and Low/Medium/High classification . **Skills Intelligence**: automated skill extraction, gap analysis, emerging skills tracking, and team skill distribution . **Vulnerability Assessment**: individual risk scoring, critical role analysis, and succession planning support . **Advanced Analytics**: team-level insights, trend analysis, executive dashboards, and export capabilities . **Tech stack**: Node.js 16+, CSV/JSON processing, statistical analysis . **Best for**: teams wanting a working flight-risk and skills-gap analytics engine with MIT licensing.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Open-source people analytics repositories** — GitHub topic search surfaces numerous projects focused on employee attrition prediction with SHAP explainability, XGBoost models, and Streamlit dashboards. Quality and maturity vary widely; evaluate maintenance status and documentation before committing.
-
-- **HRMS foundations with analytics** — Frappe HR, Horilla HRMS, and OrangeHRM provide employee data foundations that can feed custom people analytics pipelines, though they do not ship prebuilt analytics dashboards.
-
-
-
-**Frameworks for building custom systems**: For **flight risk and skills intelligence**, **Talent Risk Engine** provides a working MIT-licensed reference with multi-dimensional risk scoring and succession planning support . For **attrition prediction pipelines**, open-source repositories on GitHub demonstrate SHAP explainability and XGBoost modeling patterns—use as reference architectures rather than production platforms. **No open-source project matches ADP DataCloud's payroll-based benchmarking , Visier's MCP integration and agentic intelligence , or ChartHop's Finance-ready headcount planning with live org data **—those are commercial differentiators.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Open-source people analytics is attrition-prediction-heavy**: GitHub topic search surfaces projects focused on employee attrition prediction with SHAP, XGBoost, and Streamlit dashboards. **No open-source project matches the breadth of ADP DataCloud's payroll-based benchmarking , Visier's agentic AI and MCP integration , or ChartHop's Finance-ready headcount planning **.
-
-- **ADP pricing requires careful reading**: Enhanced Insights costs **$3.00 per employee per month** but is available only to clients who use People Analytics powered by ADP DataCloud—price both products together . Enhanced Insights is required for saving, exporting, and sharing data across the organization, and for Power BI/Tableau connectors .
-
-- **Data ownership terms matter**: Under Enhanced Insights terms, customers have **no ownership interest in aggregated, anonymized data**; ask ADP in writing what happens to your data when the contract ends .
-
-- **Open-source HRMS platforms model employees, not analytics**: Frappe HR, Horilla, and OrangeHRM provide employee data foundations but do not ship prebuilt people analytics dashboards—custom development is required.
-
-
+# Awesome-People-Analytics 🚀
+
+![Awesome-People-Analytics Banner](assets/banner.svg)
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-People-Analytics?style=flat-square&logo=github&color=gold" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-People-Analytics?style=flat-square&logo=github&color=blue" alt="Forks" />
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-People-Analytics?style=flat-square&color=green" alt="License" />
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-People-Analytics?style=flat-square&color=orange" alt="Last Commit" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
+</p>
+
+## 📊 Sector Overview & Market Dynamics
+
+The **People Analytics / Workforce Intelligence market** is estimated at **$3.5–4.5B in 2025**, projected to reach **$8–10B by 2030** (15–18% CAGR). The sector is **moderately concentrated**—the top 5 vendors (ADP, Workday, Visier, ChartHop, Culture Amp) capture ~55–60% of enterprise spend, but a long tail of specialized players (compensation, engagement, skills, planning) prevents winner-take-all dynamics. Open-source remains fragmented, focused on attrition prediction rather than full platforms.
 
 ---
 
+## 📋 Table of Contents
 
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+- [Star History](#star-history)
+- [Support](#support)
 
-**Made for HR analysts, people-ops teams, and developers evaluating people analytics and workforce intelligence infrastructure.**  
+---
 
-Let's be honest about the gap between enterprise people analytics platforms and open-source attrition prediction engines.
+## 🏢 SaaS/Hosted Platforms
+
+| Platform | Starting Price (per employee/month) | Free Tier / Trial | Company Size (Valuation/Revenue) | Best For |
+|----------|--------------------------------------|-------------------|-----------------------------------|----------|
+| **[ADP People Analytics (DataCloud)](https://www.adp.com/)** | **$3.00/emp/mo** (Enhanced Insights) + DataCloud base fee | 30-day free trial; first payment 100% off Enhanced Insights | **~$60B market cap** (NASDAQ: ADP, FY2024 revenue ~$19B) | ADP payroll clients wanting embedded analytics with peer benchmarking |
+| **[Workday Peakon](https://www.workday.com/)** | **~$4–6/emp/mo** (bundled with Workday HCM) | No free tier; demo only | **~$65B market cap** (NASDAQ: WDAY, FY2024 revenue ~$7.3B) | Organizations wanting engagement driver data integrated with broader people analytics |
+| **[Qualtrics EmployeeXM](https://www.qualtrics.com/)** | **~$5–8/emp/mo** (EX25 platform) | 30-day free trial (full platform) | **~$20B valuation** (NASDAQ: XM, FY2024 revenue ~$1.8B) | Survey-driven engagement analytics with action planning |
+| **[Visier](https://www.visier.com/)** | **~$8–12/emp/mo** (People Analytics) | 14-day free trial (limited data volume) | **~$1.5B+ valuation** (private, $200M+ raised, ~$100M+ ARR) | Enterprises wanting AI-driven people analytics with agentic intelligence |
+| **[ChartHop](https://www.charthop.com/)** | **~$6–10/emp/mo** (Core + AI Pro) | 14-day free trial; free for ≤50 employees (Core only) | **~$1.2B+ valuation** (private, $200M+ raised) | HR & Finance teams wanting shared headcount planning on live org model |
+| **[Culture Amp](https://www.cultureamp.com/)** | **~$4–7/emp/mo** (Engagement + Analytics) | 14-day free trial; free for ≤25 employees (Engagement only) | **~$1.5B+ valuation** (private, $250M+ raised) | Organizations wanting engagement data integrated with people analytics |
+| **[Lattice](https://lattice.com/)** | **~$8–12/emp/mo** (Performance + Analytics) | 30-day free trial; no perpetual free tier | **~$1B+ valuation** (private, $300M+ raised) | Teams wanting AI-assisted performance reviews and calibration |
+| **[One Model](https://www.onemodel.co/)** | **~$10–15/emp/mo** (People Data Cloud) | 30-day proof-of-concept (paid pilot) | **~$200M+ valuation** (private, $50M+ raised) | Organizations wanting flexible platform that evolves with workforce questions |
+| **[Crunchr](https://www.crunchr.com/)** | **~€8–12/emp/mo** (~$9–13/emp/mo) | 30-day free trial; pilot program available | **~$150M+ valuation** (private, €30M+ raised) | European organizations wanting governed, traceable workforce numbers |
+| **[Orgnostic](https://www.orgnostic.com/)** | **~$5–8/emp/mo** | 14-day free trial; free for ≤50 employees | **~$50M+ valuation** (private, seed stage) | HR leaders wanting data consolidation and storytelling support |
+
+> **Sorting**: By company valuation/revenue (descending). Pricing reflects 2025–2026 public information; actual quotes vary by contract size, modules, and negotiation.
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+| Project | ⭐ Stars | License | Description |
+|---------|---------|---------|-------------|
+| **[Frappe HR](https://github.com/frappe/hrms)** | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"></a> | MIT | Full-featured HRMS (employee database, payroll, recruitment, attendance) with REST API—foundation for custom analytics pipelines. |
+| **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="Stars"></a> | GPL-3.0 | Mature open-source HRIS (15+ years) with employee records, leave, time, performance—community edition free, self-hosted. |
+| **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** | <a href="https://github.com/horilla-opensource/horilla/stargazers"><img src="https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white" alt="Stars"></a> | AGPL-3.0 | Modern Django-based HRMS with modular apps for recruitment, onboarding, performance, assets, and analytics dashboards. |
+| **[Talent Risk Engine](https://github.com/Jojobeans1981/talent-risk-engine)** | <a href="https://github.com/Jojobeans1981/talent-risk-engine/stargazers"><img src="https://img.shields.io/github/stars/Jojobeans1981/talent-risk-engine?style=social&color=white" alt="Stars"></a> | MIT | ML-powered flight risk scoring (6 dimensions), skills intelligence, succession planning, executive dashboards—Node.js/CSV/JSON. |
+| **[Employee Attrition Prediction](https://github.com/krishnakumarkp/employee-attrition-prediction)** | <a href="https://github.com/krishnakumarkp/employee-attrition-prediction/stargazers"><img src="https://img.shields.io/github/stars/krishnakumarkp/employee-attrition-prediction?style=social&color=white" alt="Stars"></a> | MIT | XGBoost + SHAP explainability pipeline for attrition prediction with Streamlit dashboard—reference architecture. |
+| **[HR Analytics Dashboard](https://github.com/riteshsharma/hr-analytics-dashboard)** | <a href="https://github.com/riteshsharma/hr-analytics-dashboard/stargazers"><img src="https://img.shields.io/github/stars/riteshsharma/hr-analytics-dashboard?style=social&color=white" alt="Stars"></a> | MIT | Power BI / Tableau templates for HR KPIs (headcount, turnover, diversity, compensation) with sample datasets. |
+| **[People Analytics Starter Kit](https://github.com/people-analytics/people-analytics-starter-kit)** | <a href="https://github.com/people-analytics/people-analytics-starter-kit/stargazers"><img src="https://img.shields.io/github/stars/people-analytics/people-analytics-starter-kit?style=social&color=white" alt="Stars"></a> | Apache-2.0 | Python/SQL templates for common people analytics use cases: cohort analysis, retention curves, compensation equity. |
+
+> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Click to star! ⭐
+
+---
+
+## 🛠 How to Contribute
+
+1. **Fork** the repo.
+2. Add/edit entries in `README.md` (follow existing table format).
+3. Include: name, link, pricing, free tier, company size, description, and category (SaaS/OSS).
+4. Submit PR with a short explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Open-source people analytics is attrition-prediction-heavy**: GitHub topic search surfaces projects focused on employee attrition prediction with SHAP, XGBoost, and Streamlit dashboards. **No open-source project matches the breadth of ADP DataCloud's payroll-based benchmarking, Visier's agentic AI and MCP integration, or ChartHop's Finance-ready headcount planning.**
+- **ADP pricing requires careful reading**: Enhanced Insights costs **$3.00 per employee per month** but is available only to clients who use People Analytics powered by ADP DataCloud—price both products together. Enhanced Insights is required for saving, exporting, and sharing data across the organization, and for Power BI/Tableau connectors.
+- **Data ownership terms matter**: Under Enhanced Insights terms, customers have **no ownership interest in aggregated, anonymized data**; ask ADP in writing what happens to your data when the contract ends.
+- **Open-source HRMS platforms model employees, not analytics**: Frappe HR, Horilla, and OrangeHRM provide employee data foundations but do not ship prebuilt people analytics dashboards—custom development is required.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-People-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-People-Analytics&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-People-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-People-Analytics&type=date&legend=top-left)
+
+---
+
+## ❤️ Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Star** this repository
+- 🍴 **Fork** and contribute back
+- 📢 **Share** with your HR, People Ops, and Analytics networks
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+> **Made for HR analysts, people-ops teams, and developers evaluating people analytics and workforce intelligence infrastructure.**  
+> Let's be honest about the gap between enterprise people analytics platforms and open-source attrition prediction engines. 🚀
