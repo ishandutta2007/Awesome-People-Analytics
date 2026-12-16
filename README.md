@@ -50,7 +50,7 @@ The **People Analytics / Workforce Intelligence market** is estimated at **$3.5�
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Frappe HR](https://github.com/frappe/hrms)** | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"></a> | MIT | Full-featured HRMS (employee database, payroll, recruitment, attendance) with REST API—foundation for custom analytics pipelines. |
 | **[OrangeHRM](https://github.com/orangehrm/orangehrm)** | <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="Stars"></a> | GPL-3.0 | Mature open-source HRIS (15+ years) with employee records, leave, time, performance—community edition free, self-hosted. |
@@ -60,7 +60,7 @@ The **People Analytics / Workforce Intelligence market** is estimated at **$3.5�
 | **[HR Analytics Dashboard](https://github.com/riteshsharma/hr-analytics-dashboard)** | <a href="https://github.com/riteshsharma/hr-analytics-dashboard/stargazers"><img src="https://img.shields.io/github/stars/riteshsharma/hr-analytics-dashboard?style=social&color=white" alt="Stars"></a> | MIT | Power BI / Tableau templates for HR KPIs (headcount, turnover, diversity, compensation) with sample datasets. |
 | **[People Analytics Starter Kit](https://github.com/people-analytics/people-analytics-starter-kit)** | <a href="https://github.com/people-analytics/people-analytics-starter-kit/stargazers"><img src="https://img.shields.io/github/stars/people-analytics/people-analytics-starter-kit?style=social&color=white" alt="Stars"></a> | Apache-2.0 | Python/SQL templates for common people analytics use cases: cohort analysis, retention curves, compensation equity. |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page. Click to star! ⭐
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Click to star! ⭐
 
 ---
 
